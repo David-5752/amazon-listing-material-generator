@@ -1,0 +1,64 @@
+AMAZON LISTING PACKAGE
+
+SECTION 1: TITLE OPTIONS
+
+OPTION 1
+Product name:
+Product highlight:
+
+OPTION 2
+Product name:
+Product highlight:
+
+OPTION 3
+Product name:
+Product highlight:
+
+OPTION 4
+Product name:
+Product highlight:
+
+OPTION 5
+Product name:
+Product highlight:
+
+
+SECTION 2: FIVE BULLET POINTS
+
+OPTION 1
+1.
+2.
+3.
+4.
+5.
+
+OPTION 2
+1.
+2.
+3.
+4.
+5.
+
+OPTION 3
+1.
+2.
+3.
+4.
+5.
+
+OPTION 4
+1.
+2.
+3.
+4.
+5.
+
+OPTION 5
+1.
+2.
+3.
+4.
+5.
+
+
+SECTION 3: END

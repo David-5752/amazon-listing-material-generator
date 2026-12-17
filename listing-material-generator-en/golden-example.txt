@@ -1,0 +1,99 @@
+黄金样例（结构示范，禁止复用措辞）
+
+重要说明：
+1. 本样例仅示范"字段结构 + 判定方式 + 来源标注 + 字符数写法"，不是可复用的文案模板。
+2. 禁止照搬本样例的句式、开头钩子、用词节奏；5 套方案必须按第八章自行差异化。
+3. 本样例的产品、参数、长尾词、分数均为示例，不代表任何真实采集结果。
+4. 【交付隔离·最高优先级】本样例中出现的 `Characters:`、`Title-pool terms used:`、每点末尾的 `[X/500]`、"来源："、冲突裁决记录、卖点来源表、打分表节选等，全部是**自查与判定示范**，只能写进中文自查报告/打分表。交付给用户的 `Listing_..._EN.txt` 正文**只能含 Product name / Product highlight 与编号五点的纯英文文案**，禁止夹带上述任何字符数、评分、来源或自查字样（见 SKILL.md 硬边界 9 与 10.1）。抄写样例时只抄正文，不抄标注。
+
+========================================
+一、示例输入（虚构，仅用于演示）
+========================================
+产品名称：portable blender
+核心关键词：portable blender, personal blender, USB rechargeable blender
+产品属性：380ml, white, Tritan, 6 blades, rechargeable
+卖点：380ml capacity; USB-C charging; BPA-free Tritan body; 6 stainless blades
+品牌名：无
+目标人群：未提供（AI 合理发挥）
+使用场景：未提供（AI 合理发挥）
+语气：Professional（默认）
+
+长尾词打分表（示例，节选；匹配度按档位取单点值 100/92/84/76）：
+portable blender 380ml ............ 匹配度 100 / 置信度高（A档精确规格词）
+mini blender ...................... 匹配度 92 / 置信度高（B档通用品类词）
+smoothie maker .................... 匹配度 92 / 置信度高（B档通用品类词）
+travel blender .................... 匹配度 84 / 置信度高（C档场景用途词）
+blender for smoothies ............. 匹配度 84 / 置信度高（C档场景用途词）
+portable blender 300ml ............ 匹配度 0（容量冲突：300ml vs 380ml，硬否决）
+blender recipes book .............. 匹配度 0（中心词 book，品类不符，硬否决）
+novelty blender car shape ......... 匹配度 76 / 置信度低（D档弱意图词，造型无支撑，暂缓）
+标题池采纳（≥90，A/B 档）：portable blender 380ml, mini blender, smoothie maker
+五点池采纳（≥84，A/B/C 档且置信度高/中）：mini blender, smoothie maker, travel blender, blender for smoothies
+（D档 novelty blender car shape 虽 76 分但置信度低且不进任何池；四组目标词 + 核心词 portable/personal/USB rechargeable blender 合计 ≥5 个不同词，满足 7.2）
+
+========================================
+二、OPTION 1 完整方案（标题 + 五点 + 来源标注）
+========================================
+
+Product name: Portable Blender 380ml USB-C Rechargeable Personal Smoothie Maker
+Product highlight: Mini blender for gym and office, with a Tritan cup
+Characters: product name 65/75, highlight 50/125, total 116/200（=65+50+1 个空格分隔符）
+Title-pool terms used (≥90 A/B 档): mini blender
+冲突裁决记录：标题池词 "mini blender" 未在产品名中出现，无重复；场景 for gym and office 属 7.6 合理发挥，不作标题池关键词标注。亮点只用 B 档 92 分词，未用 C 档 84 分场景词，符合 6.2。
+
+1. 6 stainless blades and a 380ml capacity define this portable blender, built around a BPA-free Tritan body.  [106/500]
+   来源：我提供（属性提取）+ 关键词（核心词 portable blender；删去原 "and personal blender" 堆词，personal blender 由第 5 条自然承载）
+2. Tired of bulky appliances? This mini blender keeps to a compact 380ml cup, made for travel, office, and gym use.  [112/500]
+   来源：场景发挥 + 关键词（五点池词 mini blender，92分 B档）；场景按 7.6 校验：未提供 → AI 合理发挥，不含产品参数
+3. A BPA-free Tritan body and 6 stainless blades make this blender for smoothies a practical 380ml pick in white.  [110/500]
+   来源：我提供（属性提取）+ 关键词（五点池场景词 blender for smoothies，84分 C档）；"practical pick" 中性表述，未触发 5.4 同义变体
+4. Built for commuters and small kitchens, this travel blender doubles as a smoothie maker for a quick drink at your desk.  [118/500]
+   来源：场景发挥 + 关键词（五点池词 travel blender 84分 C档 + smoothie maker 92分 B档）；commuters / small kitchens 为合理发挥，未新增参数
+5. USB rechargeable power and a 380ml cup cover the basics of this personal blender: blend, pour, and carry.  [105/500]
+   来源：我提供（属性提取）+ 关键词（核心词 personal blender）
+
+卖点来源表：
+卖点1 | 我提供（属性提取）+ 关键词 | 是
+卖点2 | 场景发挥 + 关键词 | 是
+卖点3 | 我提供（属性提取） | 是
+卖点4 | 场景发挥 + 关键词 | 是
+卖点5 | 我提供（属性提取）+ 关键词 | 是
+
+========================================
+三、OPTION 2–5（仅示范标题结构，措辞禁止复用）
+========================================
+OPTION 2
+Product name: [产品名 ≤75，含至少一个核心关键词，突出不同属性排序]
+Product highlight: [亮点 ≤125，短语，含 1–3 个标题池词（≥90 A/B 档），不与产品名重复]
+Characters: product name [X]/75, highlight [X]/125, total [X]/200
+Title-pool terms used (≥90): [词1; 词2]
+
+OPTION 3
+Product name: ...
+Product highlight: ...
+Characters: ...
+Title-pool terms used (≥90): ...
+
+OPTION 4
+Product name: ...
+Product highlight: ...
+Characters: ...
+Title-pool terms used (≥90): ...
+
+OPTION 5
+Product name: ...
+Product highlight: ...
+Characters: ...
+Title-pool terms used (≥90): ...
+
+差异化要求（第八章）：5 套的五点优先角度顺序、开头钩子/句式、情感强度至少两项不同；OPTION 2–5 的五点在本样例中省略，实际生成必须完整写出。
+
+========================================
+四、自查关键判定示范
+========================================
+- 字符数：逐条用 len() 取数并写出（见上），不自查第 1/2/3/8 条只写"通过"。标题分隔符固定 1 个空格，total = 产品名 + 1 + 亮点（本例 65+1+50=116）。数字必须实测，禁止手写未经核算的值。
+- 埋词（7.2 新规）：本组五点共埋入 6 个不同目标词——portable blender（核心，第1条）、mini blender（92分 B档，第2条）、blender for smoothies（84分 C档，第3条）、travel blender（84分 C档，第4条）、smoothie maker（92分 B档，第4条）、personal blender（核心，第5条），满足"≥5 个不同词 + 每条 ≥1 个"；禁止 `this A and B` 式硬堆词，第 1 条原堆词写法已修正，`personal blender` 由第 5 条自然承载。C 档 84 分词来自五点池（≥84 且高置信），D 档 76 分 novelty 词不进池。
+- 标题池词：亮点中 mini blender（92分 B档）来自打分表，未改写；未使用 C 档场景词。
+- 场景发挥：bullets 2/4 标注"场景发挥"，只写"谁/在哪用"，无 new 参数。
+- 英文校对：a/an/the、单复数（blades/cup）、主谓一致（power and cup ... cover）逐句复核通过。
+- 禁用词：无绝对词、营销词、感叹号、全大写。
